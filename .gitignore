@@ -1,0 +1,17 @@
+# Hermes GitHub Upload
+
+node_modules/
+*.pyc
+__pycache__/
+.env
+*.log
+.DS_Store
+*.swp
+*.swo
+*~
+.cache/
+dist/
+build/
+*.egg-info/
+venv/
+.venv/
